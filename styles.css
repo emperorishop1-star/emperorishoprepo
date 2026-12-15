@@ -331,7 +331,7 @@ main {
 
 .hero-iphone .hero-copy h1 {
   font-size: clamp(48px, 7.5vw, 40px);
-  line-height: 1.05;
+  line-height: 0.9;
   font-weight: 600;
   letter-spacing: -0.022em;
   color: #f21b80;
