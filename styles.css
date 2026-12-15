@@ -334,7 +334,7 @@ main {
   line-height: 1.0;
   font-weight: 600;
   letter-spacing: -0.022em;
-  color: #f21b80;
+  color: #1d1d1f;
   margin: 0;
   text-shadow:
     0 0 28px rgba(255, 255, 255, 0.95),
@@ -348,7 +348,7 @@ main {
   line-height: 1.14286;
   font-weight: 400;
   letter-spacing: 0.011em;
-  color: #1d1d1f;
+  color: #f21b80;
   text-shadow:
     0 0 22px rgba(255, 255, 255, 0.95),
     0 0 10px rgba(255, 255, 255, 0.88),
